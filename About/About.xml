@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<ModMetaData>
+    <name>Seafloor Modpack Preset</name>
+    <author>pillbug2</author>
+    <packageId>pillbug2.preset</packageId>
+    <description>Load settings for mods. Use with Auto Mod Config.</description>
+    <supportedVersions>
+        <li>1.6</li>
+    </supportedVersions>
+    <modDependencies>
+		<li>
+			<packageId>Garethp.ModlistConfigurator</packageId>
+			<displayName>Modlist Configurator</displayName>
+			<downloadUrl>https://steamcommunity.com/linkfilter/?url=https://github.com/Garethp/rimworld-modlist-configurator</downloadUrl>
+            <steamWorkshopUrl>https://steamcommunity.com/sharedfiles/filedetails/?id=3009304695</steamWorkshopUrl>
+		</li>
+	</modDependencies>
+</ModMetaData>

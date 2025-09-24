@@ -1,0 +1,7 @@
+﻿<Defs>
+    <ModlistConfigurator.ModlistPresetDef>
+        <defName>PB_SeafloorPreset</defName>
+        <presetLabel>Seafloor Modpack Preset</presetLabel>
+        <version>1.0</version>
+    </ModlistConfigurator.ModlistPresetDef>
+</Defs>
